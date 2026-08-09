@@ -1,0 +1,277 @@
+/* --- Resume shell (screen preview) --- */
+.resume-root {
+    min-height: 100vh;
+    background: #f4f4f6;
+    padding: 32px 16px 64px;
+    color: #1f1f2e;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.resume-toolbar {
+    max-width: 210mm;
+    margin: 0 auto 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.toolbar-link {
+    color: #4a5568;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.toolbar-link:hover {
+    color: #0f766e;
+}
+
+.toolbar-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #0f766e;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.toolbar-btn:hover {
+    background: #115e59;
+}
+
+/* --- Resume sheet (A4) --- */
+.resume-sheet {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 18mm 16mm;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    color: #1f1f2e;
+    font-size: 10.5pt;
+    line-height: 1.5;
+}
+
+.resume-header {
+    text-align: left;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #0f766e;
+    margin-bottom: 18px;
+}
+
+.resume-header h1 {
+    font-size: 26pt;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin: 0 0 4px;
+    color: #0f172a;
+}
+
+.resume-title {
+    font-size: 11pt;
+    color: #0f766e;
+    font-weight: 500;
+    margin: 0 0 8px;
+    letter-spacing: 0.3px;
+}
+
+.resume-contact {
+    font-size: 9.5pt;
+    color: #4a5568;
+    margin: 0;
+}
+
+.resume-contact a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.resume-contact a:hover {
+    color: #0f766e;
+    text-decoration: underline;
+}
+
+.resume-contact .sep {
+    margin: 0 8px;
+    color: #cbd5e0;
+}
+
+/* --- Two-column body --- */
+.resume-body {
+    display: grid;
+    grid-template-columns: 1.9fr 1fr;
+    gap: 22px;
+    margin-top: 4px;
+}
+
+.resume-main section,
+.resume-aside section {
+    margin-bottom: 16px;
+}
+
+.resume-main h2,
+.resume-aside h2 {
+    font-size: 11pt;
+    color: #0f766e;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* --- Job entries --- */
+.job {
+    margin-bottom: 14px;
+}
+
+.job:last-child {
+    margin-bottom: 0;
+}
+
+.job-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.job-head h3 {
+    font-size: 11.5pt;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 0;
+}
+
+.job-head .company {
+    font-size: 10.5pt;
+    color: #0f766e;
+    margin: 2px 0 0;
+    font-weight: 500;
+}
+
+.job-meta {
+    text-align: right;
+    font-size: 9.5pt;
+    color: #64748b;
+}
+
+.job-meta p {
+    margin: 0;
+}
+
+/* --- Lists --- */
+.resume-main ul {
+    padding-left: 18px;
+    margin: 4px 0 0;
+}
+
+.resume-main li {
+    margin-bottom: 3px;
+    color: #334155;
+}
+
+.resume-main li::marker {
+    color: #0f766e;
+}
+
+.resume-main p {
+    color: #334155;
+    margin: 0;
+}
+
+/* --- Core competencies grid --- */
+.competencies {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 12px;
+    row-gap: 3px;
+}
+
+.competencies li {
+    position: relative;
+    padding-left: 12px;
+    font-size: 9.5pt;
+    color: #334155;
+}
+
+.competencies li::before {
+    content: '▹';
+    position: absolute;
+    left: 0;
+    color: #0f766e;
+    font-size: 9pt;
+}
+
+/* --- Aside groups --- */
+.skill-group,
+.edu {
+    margin-bottom: 10px;
+}
+
+.skill-group h4,
+.edu h4 {
+    font-size: 10pt;
+    color: #0f172a;
+    margin: 0 0 3px;
+    font-weight: 600;
+}
+
+.skill-group p,
+.edu p,
+.resume-aside > section > p {
+    font-size: 9.5pt;
+    color: #475569;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.muted {
+    color: #94a3b8;
+    font-style: italic;
+}
+
+/* --- Print (Ctrl+P → Save as PDF) --- */
+@media print {
+    body {
+        background: #fff !important;
+    }
+
+    .resume-root {
+        background: #fff;
+        padding: 0;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .resume-sheet {
+        box-shadow: none;
+        margin: 0;
+        padding: 14mm 14mm;
+        width: 100%;
+        min-height: 0;
+    }
+
+    @page {
+        size: A4;
+        margin: 0;
+    }
+
+    a {
+        color: inherit !important;
+        text-decoration: none !important;
+    }
+}
