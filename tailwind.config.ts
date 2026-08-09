@@ -1,5 +1,7 @@
 import type { Config } from 'tailwindcss';
 
+const withVar = (name: string) => `rgb(var(${name}) / <alpha-value>)`;
+
 const config: Config = {
     content: [
         './app/**/*.{js,ts,jsx,tsx,mdx}',
@@ -9,17 +11,22 @@ const config: Config = {
     theme: {
         extend: {
             colors: {
-                background: '#0a0a0f',
-                surface: '#12121a',
-                border: '#1f1f2e',
+                background: withVar('--color-background'),
+                surface: withVar('--color-surface'),
+                'surface-alt': withVar('--color-surface-alt'),
+                border: withVar('--color-border'),
+                'border-strong': withVar('--color-border-strong'),
                 accent: {
-                    DEFAULT: '#64ffda',
-                    muted: '#4dd6b8'
+                    DEFAULT: withVar('--color-accent'),
+                    hover: withVar('--color-accent-hover'),
+                    soft: withVar('--color-accent-soft'),
+                    faint: withVar('--color-accent-faint'),
+                    fg: withVar('--color-accent-fg')
                 },
                 text: {
-                    primary: '#e6f1ff',
-                    secondary: '#8892b0',
-                    muted: '#495670'
+                    primary: withVar('--color-text-primary'),
+                    secondary: withVar('--color-text-secondary'),
+                    muted: withVar('--color-text-muted')
                 }
             },
             fontFamily: {
@@ -28,20 +35,12 @@ const config: Config = {
             },
             keyframes: {
                 'fade-in-up': {
-                    '0%': { opacity: '0', transform: 'translateY(20px)' },
+                    '0%': { opacity: '0', transform: 'translateY(12px)' },
                     '100%': { opacity: '1', transform: 'translateY(0)' }
-                },
-                'gradient-shift': {
-                    '0%, 100%': { backgroundPosition: '0% 50%' },
-                    '50%': { backgroundPosition: '100% 50%' }
                 }
             },
             animation: {
-                'fade-in-up': 'fade-in-up 0.6s ease-out forwards',
-                'gradient': 'gradient-shift 8s ease infinite'
-            },
-            backgroundImage: {
-                'radial-fade': 'radial-gradient(circle at top, rgba(100, 255, 218, 0.08), transparent 50%)'
+                'fade-in-up': 'fade-in-up 0.5s ease-out forwards'
             }
         }
     },
