@@ -15,26 +15,36 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-    title: 'Amarnath Sathani | AI Quality Engineering Lead',
+    title: 'Amar Saahu | Quality Engineering Lead',
     description:
-        'Quality Assurance Lead with 9+ years of experience in AI/GenAI testing, RAG validation, vector databases, backend systems, and enterprise SaaS quality engineering.',
+        'Quality Engineering Lead with 9+ years of experience in test architecture, automation, SaaS quality, AI quality engineering, and scalable testing systems.',
     keywords: [
+        'Quality Engineering',
         'AI Quality Engineering',
         'RAG Validation',
         'LLM Testing',
         'Qdrant',
         'Vector Databases',
-        'SDET',
+        'Senior SDET',
         'Test Automation',
         'AccelQ',
         'Backend Testing',
-        'GenAI'
+        'GenAI',
+        'Enterprise SaaS QE'
     ],
     authors: [{ name: 'Amarnath Sathani' }],
     openGraph: {
-        title: 'Amarnath Sathani | AI Quality Engineering Lead',
-        description: 'AI Quality Engineering | RAG Validation | Enterprise SaaS QE',
-        type: 'website'
+        title: 'Amar Saahu | Quality Engineering Lead',
+        description:
+            'Quality Engineering Lead with 9+ years of experience in test architecture, automation, SaaS quality, AI quality engineering, and scalable testing systems.',
+        type: 'website',
+        siteName: 'Amar Saahu — Portfolio'
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: 'Amar Saahu | Quality Engineering Lead',
+        description:
+            'Quality Engineering Lead with 9+ years of experience in test architecture, automation, SaaS quality, AI quality engineering, and scalable testing systems.'
     }
 };
 
