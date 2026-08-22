@@ -78,28 +78,55 @@ export const education = [
 
 export const aiCapabilities = [
     {
-        title: 'LLM Gateway Quality',
+        title: 'LLM Evaluation & Prompt Regression',
         description:
-            'Own validation of token consumption, credit usage, request lifecycle, model routing, provider management, and cost tracking across Converse and other AI features.',
-        stack: ['LLM Routing', 'Token Metering', 'Cost Tracking', 'Providers']
+            'Evaluate LLM responses across releases using golden datasets — response quality, factual accuracy, hallucination detection, safety checks, and latency budgets. Run prompt regression to catch drift between model versions.',
+        stack: ['Golden Datasets', 'Hallucination Detection', 'Prompt Regression', 'Latency Budgets']
     },
     {
-        title: 'Semantic Services & Code Processor',
+        title: 'RAG Pipeline Validation',
         description:
-            'End-to-end quality for semantic indexing, Code Processor architecture, Qdrant vector database, RabbitMQ messaging infrastructure, and the indexing workflow.',
-        stack: ['Qdrant', 'Embeddings', 'RabbitMQ', 'Semantic Search']
+            'Validate the full retrieval-augmented generation pipeline: chunking strategy, embedding quality, retrieval precision, context grounding, and end-to-end response accuracy against known ground truths.',
+        stack: ['Chunking', 'Retrieval Precision', 'Grounding Checks', 'Recall@k']
     },
     {
-        title: 'Converse — Conversational Test Design',
+        title: 'Vector & Embedding Quality',
         description:
-            'Full quality ownership of Converse: prompt flow, scenario generation, test plan creation, execution flow, hallucination guardrails, and troubleshooting.',
-        stack: ['LLM', 'Prompt Eval', 'Grounding', 'Multi-turn']
+            'Test Qdrant vector indexing, embedding pipeline correctness, similarity thresholds, index freshness, and semantic search relevance — ensuring retrieval quality holds as data and models evolve.',
+        stack: ['Qdrant', 'Embedding Drift', 'Semantic Relevance', 'Index Validation']
     },
     {
-        title: 'AI Platform Ingestion',
+        title: 'AI Workflow & Pipeline Testing',
         description:
-            'Validate the AI platform ingestion pipeline that feeds semantic services and downstream retrieval — data quality, throughput, and pipeline resilience.',
-        stack: ['Ingestion', 'Pipelines', 'Data Quality']
+            'End-to-end validation of AI ingestion and orchestration pipelines — data quality gates, RabbitMQ message flow, model routing correctness, token accounting, and pipeline resilience under load.',
+        stack: ['Pipeline Testing', 'RabbitMQ', 'Data Quality Gates', 'Model Routing']
+    }
+];
+
+export const coreQACapabilities = [
+    {
+        title: 'Functional & Regression Testing',
+        description:
+            'Full product functional coverage — test case design, smoke, sanity, exploratory, and regression across every AccelQ module. Own release regression strategy across 13 modules with parallel execution and quality gates.',
+        stack: ['Test Case Design', 'Smoke & Sanity', 'Regression', 'Exploratory Testing']
+    },
+    {
+        title: 'API & Integration Testing',
+        description:
+            'Validate REST APIs, microservice contracts, webhook flows, and third-party integrations — Jira, Azure DevOps, Salesforce — covering request/response contracts, error handling, auth headers, and end-to-end integration correctness.',
+        stack: ['REST APIs', 'Contract Testing', 'Webhooks', 'Integration Flows']
+    },
+    {
+        title: 'Performance & Load Testing',
+        description:
+            'Design and execute load, stress, and soak tests using JMeter. Identify bottlenecks, validate SLAs, test Redis caching behaviour, and assess system resilience under production-scale traffic.',
+        stack: ['JMeter', 'Load Testing', 'SLA Validation', 'Redis Cache Testing']
+    },
+    {
+        title: 'Cross-platform, Mobile & Release Readiness',
+        description:
+            'Cross-browser and cross-platform validation, mobile automation with Appium on Android and iOS, execution across cloud device farms (BrowserStack, Sauce Labs, LambdaTest) and in-house labs. Own release readiness gates end-to-end.',
+        stack: ['Appium', 'BrowserStack', 'Selenium', 'Release Gates']
     }
 ];
 
@@ -187,45 +214,59 @@ export const skills = [
 
 export const projects = [
     {
-        title: 'LLM Gateway Quality',
+        title: 'Autopilot — Converse',
         description:
-            'Own validation of the LLM Gateway — the layer routing requests across models and providers, metering tokens, tracking cost, and gating Converse and other AI features.',
-        tech: ['LLM Routing', 'Token Metering', 'Cost Tracking', 'Multi-provider'],
-        impact: 'Guardrails for AI cost and reliability across every Converse release'
-    },
-    {
-        title: 'Semantic Services + Code Processor',
-        description:
-            'End-to-end quality for semantic indexing, Code Processor architecture, Qdrant vector DB, and the RabbitMQ-driven ingestion + indexing workflow.',
-        tech: ['Qdrant', 'RabbitMQ', 'Embeddings', 'Indexing'],
-        impact: 'Reliable retrieval quality feeding every AI feature in the product'
-    },
-    {
-        title: 'Converse — Conversational Test Design',
-        description:
-            'Quality owner for Converse: prompt flow, scenario generation, test plan creation, execution flow, and troubleshooting across multi-turn interactions.',
-        tech: ['LLM', 'Prompt Eval', 'Grounding', 'Multi-turn'],
+            'Quality owner for Converse, AccelQ\'s AI-powered conversational test design feature. Covers prompt flow, scenario generation, test plan creation, multi-turn execution, hallucination guardrails, and safe-rollback strategy.',
+        tech: ['Conversational AI', 'Prompt Eval', 'Scenario Generation', 'Multi-turn'],
         impact: 'Shipped with hallucination guardrails and safe-rollback strategy'
     },
     {
-        title: 'Distribution & Dynamic Agents',
+        title: 'Autopilot — LLM Gateway',
         description:
-            'Validated the agent execution subsystem — agent registration, allocation, autoscaling, and execution flow — that powers distributed test runs across environments.',
-        tech: ['Agents', 'Scaling', 'Orchestration', 'Distributed Systems'],
-        impact: 'Confidence in agent scaling behaviour under production load'
+            'Validate the LLM Gateway — the layer that routes requests across AI models and providers, meters token consumption, tracks credit usage and cost, and gates access for Converse and other Autopilot features.',
+        tech: ['Model Routing', 'Token Metering', 'Cost Tracking', 'Provider Management'],
+        impact: 'AI cost and reliability guardrails across every Autopilot release'
+    },
+    {
+        title: 'Autopilot — Semantic Services & Code Processor',
+        description:
+            'End-to-end quality for the semantic indexing layer: Code Processor architecture, Qdrant vector DB indexing, RabbitMQ-driven ingestion pipeline, and embedding workflow validation.',
+        tech: ['Qdrant', 'RabbitMQ', 'Embeddings', 'Semantic Indexing'],
+        impact: 'Retrieval quality foundation for all AI features in the product'
+    },
+    {
+        title: 'Core Platform — Distribution & Dynamic Agents',
+        description:
+            'Validated the agent execution subsystem — agent registration, allocation, autoscaling, and execution flow — that powers distributed and parallel test runs across environments.',
+        tech: ['Agent Orchestration', 'Autoscaling', 'Distributed Execution', 'Registration Flow'],
+        impact: 'Confident agent scaling behaviour validated under production load'
+    },
+    {
+        title: 'Core Platform — CI/CD Plugin Suite',
+        description:
+            'End-to-end validation of the AccelQ CI/CD plugin family — Jenkins, Bamboo, Azure DevOps, GitLab CI, TeamCity, and TFS — covering build triggers, pipeline hooks, deployment flow, and integration contracts.',
+        tech: ['Jenkins', 'Bamboo', 'Azure DevOps', 'GitLab CI', 'TeamCity'],
+        impact: 'Reliable CI/CD integrations across all major build and release platforms'
+    },
+    {
+        title: 'Core Platform — Authentication & SSO',
+        description:
+            'Own quality for AccelQ\'s Keycloak-based authentication: auth flows, SSO, roles, groups, client configuration, token lifecycle, and authorization edge cases.',
+        tech: ['Keycloak', 'SSO', 'OAuth 2.0', 'Token Lifecycle'],
+        impact: 'Zero auth regressions across major releases'
     },
     {
         title: 'Regression Excellence Program',
         description:
-            'Rebuilt the regression architecture across 13 product modules — targeted automation, parallel execution, quality-gate redesign, and higher-signal test data.',
-        tech: ['Regression', 'CI/CD', 'Parallelism', 'Observability'],
+            'Rebuilt regression architecture across 13 product modules — targeted automation, parallel execution, quality-gate redesign, and higher-signal test data to cut cycle time and production defects.',
+        tech: ['Regression Architecture', 'Parallel Execution', 'CI/CD Gates', 'Observability'],
         impact: 'Regression cycle 8h → 90min · Production defects −40% YoY'
     },
     {
         title: 'Uber — Mobile & Web QA (Accenture)',
         description:
-            'End-to-end quality on Uber projects spanning Android, iOS, and web. Requirements analysis, functional coverage, and release validation with client stakeholders.',
-        tech: ['Android', 'iOS', 'Web', 'Manual & Automation'],
+            'End-to-end quality on live Uber apps across Android, iOS, and web — Rider, Driver, and internal tools. Requirements analysis, functional coverage, and release validation with global stakeholders.',
+        tech: ['Android', 'iOS', 'Web', 'Functional & Regression'],
         impact: 'Star of the Business award — 2017 & 2018'
     }
 ];

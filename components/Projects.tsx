@@ -11,7 +11,7 @@ export default function Projects() {
                 <SectionHeading
                     label="Selected Work"
                     title="Case studies from AccelQ"
-                    description="A representative sample of AI and platform quality work I've led over the last three years."
+                    description="A representative sample of AI and platform quality work I've led over the last six years."
                 />
 
                 <div className="grid md:grid-cols-2 gap-4">

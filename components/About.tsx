@@ -4,15 +4,26 @@ import Image from 'next/image';
 import { motion } from 'framer-motion';
 import SectionHeading from './SectionHeading';
 
-const focusAreas = [
-    'AI / GenAI Testing',
-    'RAG Validation',
+const coreQA = [
+    'Functional & Regression Testing',
+    'API & Integration Testing',
+    'Performance & Load Testing',
+    'Cross-browser & Mobile Automation',
+    'Test Architecture & Framework Design',
+    'Release Readiness & QA Gates',
+    'Defect Management & RCA',
+    'Shift-left & Agile QE',
+];
+
+const aiQA = [
+    'LLM Gateway Testing',
+    'Converse (Autopilot)',
+    'Semantic Services & Qdrant',
+    'RAG Pipeline Validation',
     'LLM Evaluation',
-    'Vector Databases (Qdrant)',
-    'API & Contract Testing',
-    'CI/CD Quality Gates',
-    'Release Engineering',
-    'QE Leadership'
+    'Prompt Regression',
+    'AI Ingestion & Embedding Quality',
+    'AI Workflow Testing',
 ];
 
 export default function About() {
@@ -30,31 +41,37 @@ export default function About() {
                         className="md:col-span-3 space-y-4 text-text-secondary text-[15px] md:text-base leading-relaxed"
                     >
                         <p>
-                            I've spent the last nine-plus years shaping quality engineering
-                            practices for enterprise SaaS — most of it deep in the guts of test
-                            architecture, API automation, and release engineering.
+                            I'm the core product QA at{' '}
+                            <span className="text-text-primary font-medium">AccelQ</span> — every
+                            feature that goes into the AccelQ product, I own its quality. Not a
+                            slice of it, not a single team's work — the entire product.
                         </p>
                         <p>
-                            At <span className="text-text-primary font-medium">AccelQ</span>, I
-                            lead quality engineering for our AI-powered codeless automation
-                            platform. That includes owning the strategy for RAG evaluation, LLM
-                            output validation, Qdrant vector search testing, and prompt regression
-                            — plus the traditional QE surface: cross-browser, contract testing,
-                            performance, and CI/CD gates.
+                            That covers the full breadth of what AccelQ ships: the codeless
+                            automation engine, test design and execution, CI/CD integrations,
+                            distribution agents, authentication — and the newer AI/Autopilot layer
+                            including LLM Gateway, Converse, Semantic Services, and RAG pipelines.
                         </p>
                         <p>
-                            I care about testable systems, high-signal defect data, and shipping AI
-                            features with the same rigor as any other tier-1 product.
+                            With 9+ years in enterprise SaaS quality, I lead a team of{' '}
+                            <span className="text-text-primary font-medium">9 QE engineers across
+                            13 modules</span> and care deeply about testable systems, meaningful
+                            defect signals, and shipping every feature with the same rigor.
+                        </p>
+                        <p>
+                            I drive quality across the product lifecycle — from test strategy and
+                            automation to functional, API, integration, performance, data, AI, and
+                            production-readiness validation.
                         </p>
 
                         <div className="pt-4">
-                            <p className="text-sm font-medium text-text-primary mb-3">
-                                Focus areas
+                            <p className="text-xs font-semibold uppercase tracking-widest text-text-secondary mb-3">
+                                AI · Autopilot Quality
                             </p>
                             <div className="grid grid-cols-2 gap-x-6 gap-y-2 text-sm">
-                                {focusAreas.map((f) => (
+                                {aiQA.map((f) => (
                                     <div key={f} className="flex items-center gap-2">
-                                        <span className="h-1 w-1 rounded-full bg-accent" />
+                                        <span className="h-1 w-1 rounded-full bg-accent flex-shrink-0" />
                                         <span>{f}</span>
                                     </div>
                                 ))}
