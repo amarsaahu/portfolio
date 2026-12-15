@@ -9,6 +9,7 @@ import ThemeToggle from './ThemeToggle';
 const links = [
     { href: '#about', label: 'About' },
     { href: '#experience', label: 'Experience' },
+    { href: '#ai', label: 'AI Quality' },
     { href: '#skills', label: 'Skills' },
     { href: '#projects', label: 'Projects' },
     { href: '#contact', label: 'Contact' }

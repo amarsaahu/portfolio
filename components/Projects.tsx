@@ -10,8 +10,8 @@ export default function Projects() {
             <div className="container-narrow">
                 <SectionHeading
                     label="Selected Work"
-                    title="Case studies from AccelQ"
-                    description="A representative sample of AI and platform quality work I've led over the last six years."
+                    title="Quality work I've led"
+                    description="A representative sample of AI, platform, and enterprise app quality work — at AccelQ since 2019, and on Uber's apps before that."
                 />
 
                 <div className="grid md:grid-cols-2 gap-4">
