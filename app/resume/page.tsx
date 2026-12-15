@@ -19,7 +19,7 @@ export default function ResumePage() {
                 <header className="resume-header">
                     <h1>{profile.name}</h1>
                     <p className="resume-title">
-                        Quality Assurance Lead &nbsp;·&nbsp; AI Quality Engineer &nbsp;·&nbsp; Senior SDET
+                        Quality Assurance Lead &nbsp;·&nbsp; AI Quality Engineering
                     </p>
                     <p className="resume-contact">
                         <a href={`mailto:${profile.email}`}>{profile.email}</a>
@@ -39,7 +39,7 @@ export default function ResumePage() {
                         <section>
                             <h2>Summary</h2>
                             <p>
-                                Quality Assurance Lead with 9+ years of experience shaping quality
+                                Quality Assurance Lead with 10+ years of experience shaping quality
                                 engineering for enterprise SaaS. I lead validation of AI-powered
                                 product capabilities — RAG pipelines, LLM output quality, Qdrant
                                 vector search, and prompt regression — alongside deep work in

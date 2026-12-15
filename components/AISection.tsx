@@ -59,7 +59,7 @@ export default function AISection() {
                 <div className="pt-5">
                     <SectionHeading
                         label="Core QA Capabilities"
-                        title="Senior Product QA — end-to-end ownership"
+                        title="Product-wide QA — end-to-end ownership"
                         description="Beyond AI, I cover the full QA surface of the AccelQ product — functional, API, performance, mobile, and release validation across every module that ships."
                     />
 

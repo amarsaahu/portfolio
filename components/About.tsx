@@ -4,17 +4,6 @@ import Image from 'next/image';
 import { motion } from 'framer-motion';
 import SectionHeading from './SectionHeading';
 
-const coreQA = [
-    'Functional & Regression Testing',
-    'API & Integration Testing',
-    'Performance & Load Testing',
-    'Cross-browser & Mobile Automation',
-    'Test Architecture & Framework Design',
-    'Release Readiness & QA Gates',
-    'Defect Management & RCA',
-    'Shift-left & Agile QE',
-];
-
 const aiQA = [
     'LLM Gateway Testing',
     'Converse (Autopilot)',
@@ -30,7 +19,7 @@ export default function About() {
     return (
         <section id="about" className="section bg-surface-alt border-y border-border">
             <div className="container-narrow">
-                <SectionHeading label="A Little About Me" title="Quality Engineering at Scale" />
+                <SectionHeading label="A Little About Me" title="Leading Quality Across the Product" />
 
                 <div className="grid md:grid-cols-5 gap-10 md:gap-14 items-start">
                     <motion.div
@@ -41,22 +30,25 @@ export default function About() {
                         className="md:col-span-3 space-y-4 text-text-secondary text-[15px] md:text-base leading-relaxed"
                     >
                         <p>
-                            I'm the core product QA at{' '}
-                            <span className="text-text-primary font-medium">AccelQ</span> — every
-                            feature that goes into the AccelQ product, I own its quality. Not a
-                            slice of it, not a single team's work — the entire product.
+                            I'm the Quality Assurance Lead at{' '}
+                            <span className="text-text-primary font-medium">AccelQ</span>. I lead a
+                            team of{' '}
+                            <span className="text-text-primary font-medium">9 QE engineers across
+                            13 modules</span>, and every feature that ships in the AccelQ product
+                            goes through our quality sign-off. Not a slice of it — the entire
+                            product.
                         </p>
                         <p>
                             That covers the full breadth of what AccelQ ships: the codeless
-                            automation engine, test design and execution, CI/CD integrations,
-                            distribution agents, authentication — and the newer AI/Autopilot layer
-                            including LLM Gateway, Converse, Semantic Services, and RAG pipelines.
+                            automation engine, enterprise app libraries (Oracle Fusion, Workday,
+                            SAP), CI/CD integrations, distribution agents, authentication — and the
+                            AI/Autopilot layer including LLM Gateway, Converse, and Semantic
+                            Services.
                         </p>
                         <p>
-                            With 9+ years in enterprise SaaS quality, I lead a team of{' '}
-                            <span className="text-text-primary font-medium">9 QE engineers across
-                            13 modules</span> and care deeply about testable systems, meaningful
-                            defect signals, and shipping every feature with the same rigor.
+                            In 10+ years of quality work, from Uber's mobile apps to enterprise
+                            SaaS, I've cared most about testable systems, meaningful defect signals,
+                            and releasing every feature with the same rigor.
                         </p>
                         <p>
                             I drive quality across the product lifecycle — from test strategy and

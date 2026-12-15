@@ -48,9 +48,8 @@ export default function Contact() {
                         viewport={{ once: true }}
                         className="mt-4 text-text-secondary leading-relaxed"
                     >
-                        I'm open to conversations about AI Quality Engineering, Senior SDET, and
-                        Quality Engineering Lead roles at product companies working on AI-powered
-                        software.
+                        I'm open to conversations about QA Lead and Quality Engineering leadership
+                        roles at product companies building AI-powered software.
                     </motion.p>
 
                     <motion.div

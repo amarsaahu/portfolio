@@ -1,6 +1,6 @@
 export const profile = {
     name: 'Amarnath Sathani',
-    titles: ['Quality Assurance Lead', 'AI Quality Engineer', 'Senior SDET'],
+    titles: ['Quality Assurance Lead', 'AI Quality Engineering'],
     email: '117amarnath@gmail.com',
     phone: '+91 99636 46527',
     location: 'Hyderabad, India',
@@ -8,11 +8,11 @@ export const profile = {
     github: 'https://github.com/amarsaahu',
     linkedin: 'https://www.linkedin.com/in/amarnath-sathani-813727105/',
     summary:
-        'Quality Assurance Lead with 9+ years of experience in enterprise SaaS quality engineering. Currently leading a team of 9 QE engineers across 13 product modules at AccelQ — spanning AI platform services (LLM Gateway, Semantic Services + Qdrant, Converse), authentication (Keycloak SSO), distribution & dynamic agents, and CI/CD integrations. Reduced regression cycle from 8 hours to 90 minutes and cut production defects by 40% year-over-year.'
+        'Quality Assurance Lead with 10+ years of experience in enterprise SaaS quality engineering. Currently leading a team of 9 QE engineers across 13 product modules at AccelQ — spanning AI platform services (LLM Gateway, Semantic Services + Qdrant, Converse), authentication (Keycloak SSO), distribution & dynamic agents, and CI/CD integrations. Reduced regression cycle from 8 hours to 90 minutes and cut production defects by 40% year-over-year.'
 };
 
 export const heroStats = [
-    { label: 'Years of experience', value: '9+' },
+    { label: 'Years of experience', value: '10+' },
     { label: 'QE engineers led', value: '9' },
     { label: 'Product modules owned', value: '13' },
     { label: 'Regression cycle', value: '8h → 90m' }
@@ -25,21 +25,16 @@ export const experience = [
         period: 'Oct 2019 — Present',
         location: 'Hyderabad, India',
         highlights: [
-            'Lead a team of 9 QE engineers across 13 product modules of an enterprise SaaS codeless automation and agile management platform.',
-            'Own end-to-end quality for the AI platform stack — LLM Gateway (token accounting, model routing, provider management, cost tracking), Semantic Services + Code Processor (Qdrant vector indexing, RabbitMQ messaging, embedding pipeline), and Converse (conversational test design, prompt flow, scenario generation, execution).',
+            'Lead a team of 9 QE engineers across 13 product modules of AccelQ, an enterprise SaaS codeless automation platform — owning test strategy, work allocation, and quality sign-off for every release.',
+            'Run release readiness end-to-end: regression planning, defect triage with developers across modules, fix verification, and the final go / no-go call.',
             'Cut regression cycle from ~8 hours to ~90 minutes through targeted automation, parallel execution, and quality-gate redesign.',
-            'Reduced production defects by ~40% year-over-year via shift-left partnerships, improved RCA loops, and higher-signal test data.',
-            'Own quality for Authentication & SSO on Keycloak — auth flows, authorization, roles/groups/clients, and token lifecycle.',
-            'Validate Distribution & Dynamic Agents subsystem — agent registration, allocation, scaling, and execution flow across the platform.',
-            'Test External APIs & Integrations including webhooks and integrations with Jira, Azure DevOps, and Salesforce.',
-            'Cover CI/CD Integrations end-to-end and validate the AccelQ CI/CD plugin family — Jenkins, Bamboo, Azure DevOps, GitLab, TeamCity, TFS — including build triggers, deployment flow, and automation hooks.',
-            'Validate Storage Services (file handling, object storage, lifecycle) and Redis-based caching (invalidation, distributed caching, performance).',
-            'Test Dashboard analytics — widgets, metrics, data sources, and end-to-end reporting workflow.',
-            'Design and validate RAG pipelines: chunking, embedding quality, retrieval precision, grounding checks, and hallucination detection.',
-            'Run LLM evaluation across releases: prompt regression, response quality, factual accuracy, safety, and latency budgets against golden datasets.',
-            'Own release gates in CI/CD (Jenkins, Bamboo, TeamCity, Azure DevOps, TFS) — smoke, regression, contract, and integration suites per commit and per release.',
-            'Drive cross-browser and cross-platform validation, mobile automation with Appium, and execution across cloud device farms (BrowserStack, Sauce Labs, LambdaTest / TestMu) plus in-house physical device labs.',
-            'Mentor QE engineers on automation architecture, API testing, AI evaluation, and release ownership.'
+            'Reduced production defects by ~40% year-over-year via shift-left testing in the dev cycle, tighter RCA loops, and higher-signal test data.',
+            'Own quality for the Autopilot AI stack — LLM Gateway (model routing, token and cost tracking), Semantic Services with Qdrant and RabbitMQ, and Converse (AI-driven test design and generation).',
+            'Validate Autopilot across multiple LLM providers — OpenAI GPT, Anthropic Claude, Google Gemini, and AWS Bedrock — including provider switching, output consistency, and image-based inputs.',
+            'Validate enterprise application command libraries for Oracle Fusion, Workday, and SAP, including migration of SAP commands into the core framework.',
+            'Own quality for core platform services — Keycloak authentication & SSO, distributed execution agents, CI/CD plugins (Jenkins, Bamboo, Azure DevOps, GitLab, TeamCity, TFS), and integrations with Jira, Azure DevOps, and Salesforce.',
+            'Drive web, mobile, and cross-browser validation — including the mobile test recorder and Appium automation — across BrowserStack, Sauce Labs, LambdaTest, and in-house device labs.',
+            'Mentor QE engineers on test design, API testing, AI evaluation, and release ownership.'
         ],
         domains: ['E-commerce', 'CRM', 'Payroll', 'Enterprise SaaS', 'Retail', 'Travel']
     },
@@ -135,6 +130,7 @@ export const skills = [
         category: 'AI & GenAI',
         items: [
             'LLM Gateway Testing',
+            'Multi-provider LLMs (GPT, Claude, Gemini, Bedrock)',
             'RAG Validation',
             'LLM Evaluation',
             'Prompt Engineering',
@@ -160,6 +156,21 @@ export const skills = [
             'Release Validation',
             'Agile'
         ]
+    },
+    {
+        category: 'Leadership',
+        items: [
+            'QA Team Leadership',
+            'Test Strategy & Planning',
+            'Release Go / No-Go',
+            'Defect Triage',
+            'Cross-team Coordination',
+            'Mentoring'
+        ]
+    },
+    {
+        category: 'Enterprise Apps',
+        items: ['Oracle Fusion', 'Workday', 'SAP']
     },
     {
         category: 'Backend & Data',
@@ -223,7 +234,7 @@ export const projects = [
     {
         title: 'Autopilot — LLM Gateway',
         description:
-            'Validate the LLM Gateway — the layer that routes requests across AI models and providers, meters token consumption, tracks credit usage and cost, and gates access for Converse and other Autopilot features.',
+            'Validate the LLM Gateway — the layer that routes requests across AI providers (GPT, Claude, Gemini, Bedrock), meters token consumption, tracks credit usage and cost, and gates access for Converse and other Autopilot features.',
         tech: ['Model Routing', 'Token Metering', 'Cost Tracking', 'Provider Management'],
         impact: 'AI cost and reliability guardrails across every Autopilot release'
     },
@@ -254,6 +265,13 @@ export const projects = [
             'Own quality for AccelQ\'s Keycloak-based authentication: auth flows, SSO, roles, groups, client configuration, token lifecycle, and authorization edge cases.',
         tech: ['Keycloak', 'SSO', 'OAuth 2.0', 'Token Lifecycle'],
         impact: 'Zero auth regressions across major releases'
+    },
+    {
+        title: 'Enterprise Apps — Oracle Fusion, Workday & SAP',
+        description:
+            'Validated AccelQ\'s command libraries for enterprise applications — new Oracle Fusion and Workday commands, SAP user-extension commands migrated into the core framework, and matching-logic changes that make commands more resilient.',
+        tech: ['Oracle Fusion', 'Workday', 'SAP', 'Command Libraries'],
+        impact: 'Reliable codeless automation for major ERP and HCM platforms'
     },
     {
         title: 'Regression Excellence Program',

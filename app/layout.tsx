@@ -15,9 +15,9 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-    title: 'Amar Saahu | Quality Engineering Lead',
+    title: 'Amarnath Sathani | Quality Assurance Lead',
     description:
-        'Quality Engineering Lead with 9+ years of experience in test architecture, automation, SaaS quality, AI quality engineering, and scalable testing systems.',
+        'Quality Assurance Lead with 10+ years of experience leading product quality for enterprise SaaS — test strategy, automation, release ownership, and AI quality engineering.',
     keywords: [
         'Quality Engineering',
         'AI Quality Engineering',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
         'LLM Testing',
         'Qdrant',
         'Vector Databases',
-        'Senior SDET',
+        'Quality Assurance Lead',
         'Test Automation',
         'AccelQ',
         'Backend Testing',
@@ -34,17 +34,17 @@ export const metadata: Metadata = {
     ],
     authors: [{ name: 'Amarnath Sathani' }],
     openGraph: {
-        title: 'Amar Saahu | Quality Engineering Lead',
+        title: 'Amarnath Sathani | Quality Assurance Lead',
         description:
-            'Quality Engineering Lead with 9+ years of experience in test architecture, automation, SaaS quality, AI quality engineering, and scalable testing systems.',
+            'Quality Assurance Lead with 10+ years of experience leading product quality for enterprise SaaS — test strategy, automation, release ownership, and AI quality engineering.',
         type: 'website',
-        siteName: 'Amar Saahu — Portfolio'
+        siteName: 'Amarnath Sathani — Portfolio'
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Amar Saahu | Quality Engineering Lead',
+        title: 'Amarnath Sathani | Quality Assurance Lead',
         description:
-            'Quality Engineering Lead with 9+ years of experience in test architecture, automation, SaaS quality, AI quality engineering, and scalable testing systems.'
+            'Quality Assurance Lead with 10+ years of experience leading product quality for enterprise SaaS — test strategy, automation, release ownership, and AI quality engineering.'
     }
 };
 

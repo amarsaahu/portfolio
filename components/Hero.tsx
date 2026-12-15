@@ -22,16 +22,19 @@ export default function Hero() {
                         {profile.name}
                     </h1>
 
-                    <p className="mt-4 text-xl md:text-2xl text-text-secondary leading-snug">
-                        Quality Engineering Lead building reliable, scalable AI-powered SaaS products.
+                    <p className="mt-4 text-xl md:text-2xl font-medium text-accent leading-snug">
+                        Quality Assurance Lead
+                    </p>
+                    <p className="mt-2 text-lg md:text-xl text-text-secondary leading-snug">
+                        Leading product quality for enterprise SaaS and AI-powered features.
                     </p>
 
                     <p className="mt-6 text-base md:text-lg text-text-secondary leading-relaxed max-w-2xl">
                         Currently leading a team of{' '}
                         <span className="text-text-primary font-medium">9 QE engineers across 13 product modules</span>{' '}
-                        at <span className="text-text-primary font-medium">AccelQ</span> — owning quality
-                        for the LLM Gateway, Semantic Services + Qdrant, Converse, authentication (Keycloak),
-                        and CI/CD integrations.
+                        at <span className="text-text-primary font-medium">AccelQ</span> — owning test
+                        strategy and release sign-off across the core platform, enterprise app automation,
+                        and the Autopilot AI stack.
                     </p>
 
                     <div className="mt-8 flex flex-wrap items-center gap-3">
